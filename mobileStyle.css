@@ -1,0 +1,186 @@
+@media only screen and (max-width: 600px) {
+  body {
+    background-color: lightgray;
+  }
+
+  header h1 {
+    font-size: 36px; 
+    text-align: center;
+    padding: 15px;
+    margin: 10px 0;
+  }
+
+   nav a {
+    color: #333333;
+    text-decoration: none;
+    font-size: 16px;
+  }
+
+nav li {
+    margin: 10px 0;
+    display: block;
+  }
+  nav a:hover {  
+     font-weight: bold;
+     font-size: larger;
+     color: darkcyan;}
+
+  header p {
+    color: darkcyan;
+    margin: 10px;
+    font-size: 14px;
+    text-align: center;
+  }
+
+  nav {
+    float: none;
+    text-align: center;
+    margin: 0 auto;
+  }
+
+
+  aside {
+    float: none;
+    width: auto;
+    margin: 0 10px;
+    padding: 10px;
+  }
+
+  aside a {
+    color: darkcyan;
+    display: block;
+    margin-bottom: 10px;
+  }
+     aside a:hover {  font-weight: bold;
+     font-size: larger;
+     color: darkcyan; }
+     td { padding: 5px;}
+
+.float-right {
+     margin-right: 0px;
+     margin-left: 0px;
+       float: none;}
+.float-left { 
+    margin-bottom: 0px;
+     margin-right: 0px;
+     float: none;}
+.clear-right {
+      clear: none;}
+.clear-left { 
+     clear: none;}
+
+  aside img {
+    width: 100%;
+    height: auto;
+  }
+
+  h2 {
+    padding: 5px;
+    border-left: 2px solid darkcyan;
+    border-bottom: 2px dashed darkcyan;
+    width: auto;
+  }
+
+  #Display {
+    display: flex;/* Use Flexbox to arrange child elements in a row or column */
+    flex-direction: column;/* Stack elements vertically for mobile layout */
+    align-items: stretch;/* Make child elements stretch to fill the container’s width */
+    
+  }
+img {
+  max-width: 90%;
+  height: auto;
+  margin-left: 0px;
+  border: 2px solid darkcyan;
+}
+video {
+       max-width: 90%;
+     height: auto;
+     display: block ;
+      border: 2px solid darkcyan;} 
+
+  #logo {
+    height: 80px;
+    width: 80px;
+    display: block;
+    margin: 10px auto;
+  }
+
+  #internal ul {
+    margin-top: 30px;
+    padding: 0;
+    list-style: none;
+    text-align: center;
+  }
+
+  #internal a {
+    color: darkcyan;
+    text-decoration: none;
+    font-weight: bold;
+    display: block;
+  }
+  #internal li {
+    background-color: lightgray;
+    margin: 5px auto;
+    border: 1px dashed darkcyan;
+    padding: 10px;
+    display: block;
+    width: 80%;
+  }
+  #internal li:hover,
+
+
+  footer {
+    background-color: darkcyan;
+    text-align: center;
+    padding: 10px;
+    color: lightgrey;
+    clear: both;
+  }
+
+  footer a {
+    color: lightgrey;
+    text-decoration: none;
+  }
+
+  footer ul {
+    padding: 0;
+    list-style-type: none;
+  }
+
+  footer li {
+    margin-bottom: 5px;
+  }
+
+  hr {
+    clear: both;
+    margin: 20px 0;
+  }
+ p {
+    margin: 15px;
+    text-indent: 0;
+    font-size: 14px;
+    line-height: 1.5;
+  }
+  main {
+    padding: 10px;
+    margin: 0;
+    background-color: silver;
+    overflow: auto;
+  }
+ 
+}
+img {
+  max-width: 90%;
+  height: auto;
+  margin-left: 0px;
+  border: 2px solid darkcyan;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: zoom-in;
+}
+
+img:active {
+  transform: scale(1.2);
+  box-shadow: 0 0 10px rgba(0, 139, 139, 0.5);
+  z-index: 10;
+}

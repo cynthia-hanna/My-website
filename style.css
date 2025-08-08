@@ -1,0 +1,121 @@
+body { background-color:lightgray;}
+ header h1 { 
+     padding: 10px 10px 0px 10px;
+     margin: 10px 10px 9px 10px;
+     font-size: 60px;}
+nav a { 
+     color: #333333;
+     text-decoration: none;}
+nav li { 
+     margin-right: 20px;
+     display: inline;}
+
+nav a:hover {  
+     font-weight: bold;
+     font-size: larger;
+     color: darkcyan;}
+     header p { 
+          color: darkcyan;
+          margin: 20px;}
+     nav {
+           float: right;}
+     main li { padding: 5px;} 
+     main dt { padding: 3px;} 
+     aside { 
+          padding: 10px;
+          margin: 10px;
+          width: 210px;
+          float: left;}
+     aside a { 
+     color: darkcyan}
+     aside a:hover {  font-weight: bold;
+     font-size: larger;
+     color: darkcyan; }
+aside img { 
+          height: 210px;
+          width: 200px;}
+ h2 { 
+     padding: 10px;
+     border-left: 2px solid darkcyan;
+     width: 190px;
+     border-bottom: 2px dashed darkcyan;}
+
+td { padding: 5px;}
+#Display { 
+    align-items: center;
+     justify-content: space-between; /* Flex container: items spaced horizontally with space between, and vertically centered */
+     display: flex;}
+
+.float-right {
+     margin-right: 100px;
+     margin-left: 20px;
+       float: right;}
+.float-left { 
+    margin-bottom: 70px;
+     margin-right: 10px;
+     float: left;}
+.clear-right {
+      clear: right;}
+.clear-left { 
+     clear: left;}
+
+img { border: 2px solid dark;}
+video { border: 2px solid darkcyan;}
+#logo { 
+     height: 100px;
+     width: 100px;}
+#internal ul{ 
+     margin-top: 80px;
+    padding: 0;
+     list-style: none;}
+#internal a{ 
+     width: 180px;
+     margin-right: 0px;
+     font-weight: bold;
+      color: darkcyan;
+     text-decoration: none;}
+     #internal li { 
+          background-color: lightgray;
+          margin: 5px;
+          border: 1px dashed darkcyan;
+          padding: 10px;
+          display: block;}
+     #internal li:hover {
+           background-color: darkcyan;}
+            #internal a:hover {
+           color: lightgray;}
+           footer a {
+            color: lightgrey;
+            }
+        footer ul{ 
+            padding: 10px;
+            color: lightgrey;
+            text-align: center;
+            list-style-type: none;}
+            footer { 
+
+                background-color: darkcyan;
+                clear: right;}
+                footer li {margin-bottom: 5px;}
+            hr {clear: both;}
+p {
+  margin-bottom: 40px; 
+}
+img {
+    border: 2px solid darkcyan;
+     margin-bottom: 20px;}
+     video {  margin-bottom: 30px;}
+    
+main {
+   padding: 15px;
+  margin-left: 215px;
+  margin-top: 30px;
+  background-color: silver;
+overflow: auto; /*   Ensures <main> includes floated elements inside it, fixing layout and background issues */
+}
+img:hover {
+  box-shadow: 0 0 70px darkcyan;
+}
+video:hover {
+  box-shadow: 0 0 70px darkcyan;
+}
